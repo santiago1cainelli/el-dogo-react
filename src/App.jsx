@@ -7,7 +7,7 @@ function App(){
     <>
       <div>
         <h1> {nombreApp} </h1>
-        <p>¡Bienvenido! Aca se gestionan los clientes y las mascotas</p>
+        <p>¡Bienvenido! Acá se gestionan los clientes y las mascotas</p>
 
         <section>
           <h2>Gestion de clientes</h2>
